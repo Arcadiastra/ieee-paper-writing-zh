@@ -4,4 +4,4 @@
 
 保持单段连贯论述，不必让每个职责各占一句。
 
-模板：[LaTeX 结构片段](../assets/templates/abstract.tex)。占位项需用实际研究内容替换。
+模板：[LaTeX 结构片段](../assets/templates/abstract.tex)。占位项需用实际研究内容替换，关键词替换后须按英文首字母（A–Z）升序排列。
